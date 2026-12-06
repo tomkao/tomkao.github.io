@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://tianmu-apt-sale.tomkao.com/sitemap.xml
